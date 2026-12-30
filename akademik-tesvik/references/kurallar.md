@@ -113,11 +113,12 @@ Neyin sayılacağı [Y m. 7/8]:
 - Aynı esere bir makale ya da kitabın birkaç yerinde yapılan atıf **tek** atıftır. Bölüm yazarları farklı kitapta her bölüm ayrı sayılır.
 - Bir makale, başvuru sahibinin iki farklı eserine atıf yapıyorsa her eser için ayrı satır açılır. [Hükmün "aynı yayın veya esere" ifadesinden; Ö]
 - **Erken erişim:** Cilt ve sayfa bilgisi olmayan makaledeki atıf beyan edilmez. [Y m. 7/4 ile birlikte 7/8; bazı üniversite rehberleri bunu açıkça yazar: Ü]
-- Yıl olarak çevrimiçi çıkış tarihi değil, **cilt/sayı yılı** alınır. Kitapta yayım ya da telif yılı alınır. Cilt yılı sonraki yılsa sonraki başvuruya kalır. [Ö]
+- Yıl olarak çevrimiçi çıkış tarihi değil, **cilt/sayı yılı** alınır. Cilt yılı sonraki yılsa sonraki başvuruya kalır. [Ö]
+- **Kitapta yayımlanma yılı** esastır [Y m. 7/4]. Künyedeki telif yılı, yayıncının çıkış tarihi ve veri tabanındaki yıl birbirinden farklı olabilir. Farklıysa üçünü de not et, başvuru sahibine sor ve bütün kitaplarda **aynı ölçütü** kullan: birinde telif yılına, diğerinde çıkış tarihine dayanmak itiraza açıktır. Beyan edilen kitap sonraki yıl yeniden beyan edilmez. [Ö]
 - Sayfa yerine makale numarası kullanan dergilerde makale numarası yazılır. [Ö]
 
 ### Tebliğ (en çok 20 puan)
-k × 15. Hakemli uluslararası etkinlikte **sözlü** sunulmuş ve **tam metni** kitapçıkta yayımlanmış olmalı. Türkiye dışında en az beş ülkeden sözlü sunum yapan konuşmacı, tebliğlerin yarıdan fazlasının Türkiye dışından olması ve etkinliğin uluslararası niteliği için **üniversite yönetim kurulu kararı** gerekir. [Y m. 7/9] Bu karar için ayrı ve erken bir son tarih olabilir.
+Oran k × 15'tir; puan 20 × (k × 15)/100, yani tek yazarlı bir tebliğ **3 puan** eder. Hakemli uluslararası etkinlikte **sözlü** sunulmuş ve **tam metni** kitapçıkta yayımlanmış olmalı. Türkiye dışında en az beş ülkeden sözlü sunum yapan konuşmacı, tebliğlerin yarıdan fazlasının Türkiye dışından olması ve etkinliğin uluslararası niteliği için **üniversite yönetim kurulu kararı** gerekir. [Y m. 7/9] Bu karar için ayrı ve erken bir son tarih olabilir.
 
 ### Ödül (en çok 20 puan)
 YÖK Yılın Doktora Tezi, TÜBİTAK Bilim, TÜBA Akademi: 100. Yurt dışı bilim ödülü 40; yurt içi bilim ödülü 20. Güzel sanatlar (A4) uluslararası derece 40, ulusal 20; mimarlık, planlama ve tasarım yarışması (A3) 20. Bilim ödülü sürekli verilmeli, daha önce en az beş kez verilmiş olmalı, sitede duyurulmalı ve jürisi bulunmalı. Yayın teşviki, teşekkür belgesi, burs, tebliğ ödülü, hakemlik ödülü ve kendi üniversitesinden alınan ödül sayılmaz. [Y m. 7/10, Tablo 4]

@@ -25,13 +25,19 @@ Akademik Teşvik 2027/            (2026 faaliyetleri)
 Numara üç yerde aynı olmalı: klasör, dosya adı, tablo satırı. Atıf çıkarılırsa numaraları yeniden sırala ve üçünü birlikte güncelle.
 
 ## Atıf hangi yolla kanıtlanabilir
-Yönetmelik atıf için belirli bir belge saymaz; "örnek, kanıt ve belgelerin ilan edilen usule uygun" sunulmasını ister (m. 6/1). Tereddütte komisyon karar verir (m. 4/4, 5/3). Bu yüzden **önce kendi üniversitenin rehberine, yoksa önceki yılın sonuç listesindeki ret gerekçelerine bak.**
+Yönetmelik atıf için belirli bir belge saymaz; "örnek, kanıt ve belgelerin ilan edilen usule uygun" sunulmasını ister (m. 6/1). Tereddütte komisyon karar verir (m. 4/4, 5/3). Belge seçerken sıra şudur:
+1. Üniversitenin bu yılki rehberi ve duyurusu
+2. Üniversitenin önceki sonuç listelerindeki ret gerekçeleri
+3. Başvuru sahibinin önceki yıllarda puanı düşülmeden kabul edilen kanıtları. Mümkün olan her kalemde aynı belge türünü ve sayfa düzenini kullan. Geçmiş kabul yalnız örneği bulunan türler için dayanaktır: önceki yıllarda kitap atfı ya da WoS dışı dergi yoksa bunları ayrı grup olarak raporla. Kabul edilmiş olması beyanın doğru olduğunu da göstermez; mükerrer kontrolünü yine yap.
+4. Aşağıdaki varsayılan düzen
 
 | Yol | Ne sunulur | Nerede geçerli |
 |---|---|---|
 | **A. Tam sayfa seti** (varsayılan) | Atıf alan eserin ilk sayfası; atıf yapan eserin ilk sayfası, atıf sayfası, kaynakça sayfası; indeks belgesi | En kapsamlı yol; her kategoride kullanılabilir. Kitaplarda kapak, künye ve yayınevi belgesi eklenir |
 | **B. WoS atıf listesi çıktısı** | WoS'ta eserin süzülmüş atıf listesi; bazı yerlerde ek olarak eserin ilk sayfası ve indeks belgesi | Yalnız WoS'ta görünen atıflar ve yalnız bunu kabul eden üniversiteler |
-| **C. Yayıncı sayfasının ekran görüntüsü** | Künye, kaynakça ya da kitap bilgisini gösteren sayfa; açık adres ve erişim tarihi | Bazı rehberlerde, gerekli bilgi sayfadan görülebiliyorsa. Metin içi atfı çoğu zaman göstermez |
+| **C. Yayıncının kendi sayfasının ekran görüntüsü** | Künye, kaynakça ya da kitap bilgisini gösteren sayfa; açık adres ve erişim tarihi | Bazı rehberlerde, gerekli bilgi sayfadan görülebiliyorsa. Metin içi atfı çoğu zaman göstermez |
+
+**Scopus kayıtlarını kanıt olarak kullanma.** Atıf ve indeks belgesi WoS'tan ya da yayıncının (derginin) kendi sayfasından alınır. Bu, Yönetmelikte yazan bir yasak değil, bu becerinin temkinli uygulama kuralıdır; bazı üniversiteler Scopus'u "Diğer" dergiler için dizin olarak kabul eder. Rehber açıkça kabul ediyorsa ek belge olarak konabilir. Dergi sayfasının ekran görüntüsünde Scopus adının geçmesi sorun değildir; işareti diğer bilgilere koy.
 
 Google Scholar, Crossref ve benzeri listeler taramada işe yarar; incelenen rehberlerde tek başına yeterli kanıt olarak geçmiyor.
 
@@ -61,15 +67,31 @@ Google Scholar, Crossref ve benzeri listeler taramada işe yarar; incelenen rehb
 
 Süzülmemiş liste kanıt sayılmayabilir. Üniversitenin B yolunu kabul ettiği yazılı olarak görülmedikçe A yolunu hazırla; WoS listesi varsa onu **ek belge** olarak koy.
 
-### Tam metne ulaşılamıyorsa
-Sırayla: açık erişim sürümü, kütüphaneler arası ödünç, yazardan istek. Olmazsa C yolunu ancak rehber izin veriyorsa kullan. Metin içi atıf sayfası zorunluysa bu atıf belgesiz sayılır: puanı "belgesi eksik" olarak ayır ve yerine yedek atıf ara.
+### İstenen belge bulunamıyorsa
+Bütün kalemler için geçerlidir. Önce belgeyi yasal yoldan edinmeyi dene: açık erişim sürümü, kurum erişimi, kütüphaneler arası ödünç, yazardan istek. Olmazsa eldeki **en sağlam** kanıtı sun ve eksiği gizleme.
+
+Tam metni olmayan atıf için tercih sırası:
+1. **WoS:** eserin atıf listesi, atıf yapan yayının kaydı ve kaynakçasında eserin göründüğü sayfa
+2. **Yayıncının kendi sayfası:** künye ve kaynakça; varsa ücretsiz önizlemedeki ilk sayfalar ve künye sayfası
+3. **Yayıncının Crossref'e bildirdiği kaynakça:** yalnız ilk ikisi kaynakçayı göstermiyorsa; neden kullanıldığını notta yaz
+
+PDF'in **ilk sayfasına kısa bir "Açıklama notu"** koy:
+- atıf yapan ve atıf alan eserin künyesi
+- eksik belge ve nedeni, örneğin "Atıf yapan eserin tam metnine erişim sağlanamadı"
+- üç sütunlu tablo: istenen belge, bu dosyada sunulan, sayfa numarası. Sunulamayan belgeye "sunulamadı" yaz.
+
+Notta yalnız doğru ve doğrulanmış bilgi yer alır. Sayfa numaralarını bitmiş PDF'ten kontrol et. Kaynaklar kaynakçayı farklı numaralıyorsa bunu da belirt.
+
+Not, belgenin yerini tutmaz. Metin içi atıf sayfasını zorunlu tutan üniversitede bu atıf reddedilebilir: puanını raporda ayrı göster, yedek atıf ara. Tam metin sonradan bulunursa kanıtı normal düzende yeniden hazırla.
 
 ## Atıf kanıt PDF'i (`<Eser>_n.pdf`)
 Tek PDF, bu sırayla:
 1. **Atıf yapan eserin ilk sayfası**: başlık, yazarlar, dergi, cilt, sayfa ve yıl. Künye satırını işaretle.
 2. **Atfın metinde geçtiği sayfa**: atıf cümlesini işaretle. Atıf bir tablodaysa eserin bulunduğu satırın tamamını işaretle.
 3. **Kaynakça sayfası**: eserin kaydını işaretle. Kayıt iki sayfaya bölünüyorsa ikisini de koy.
-4. **İndeks belgesi**: dergi adı, ISSN ve indeksin göründüğü sayfa.
+4. **İndeks belgesi**: dergi adı, ISSN ve indeksin göründüğü sayfa. Kitapta bunun yerine künye ve yayınevi belgesi konur.
+
+Eksik belge varsa bunların önüne açıklama notu gelir (yukarıya bak).
 
 İşaretleme sarı ve metni okunur bırakacak biçimde olmalı. Her PDF'i sayfa görüntüsüne çevirip **gözle kontrol et**; numaralı kaynakçada işaretlenen numaranın gerçekten bu esere ait olduğunu doğrula.
 
@@ -78,16 +100,27 @@ Tek PDF, bu sırayla:
 ## İndeks belgesi
 | Kategori | Belge |
 |---|---|
-| SCI grubu | Master Journal List'te derginin indeksini gösteren sayfa |
+| SCI grubu | Master Journal List'te derginin **profil sayfası** (aşağıya bak) |
 | Alan | Derginin alan endeksindeki kaydı |
-| Diğer | Scopus kaynak sayfası (tarama yılları görünür) ya da beş yıllık yayın, uluslararası kurul ve hakemlik sürecini gösteren dergi sayfaları |
-| Ulakbim | TR Dizin dergi kaydı |
-| Kitap | Kapak, ISBN ve basım yılını gösteren künye sayfası, yayınevinin uluslararası niteliğini gösteren sayfa |
+| Diğer, ESCI'de | Master Journal List profil sayfası; indeks satırında ESCI görünür |
+| Diğer, WoS'ta yok | Derginin kendi sayfaları (aşağıya bak) |
+| Ulakbim | TR Dizin dergi sayfası: ad, ISSN ve dizinlendiği yıllar |
+| Kitap | Dergi indeksi istenmez. Kapak, ISBN ve basım yılını gösteren künye sayfası; yayınevinin uluslararası niteliğini gösteren kendi sayfası (kuruluş ya da faaliyet süresi, aynı alandaki kitap listesi) |
 
-Web sayfası çıktılarında açık adres ve tarih görünmeli.
+**Master Journal List profil sayfası:** Dergiyi ISSN ile ara, "View profile page" ile aç. Dergi adı, ISSN ve "Web of Science Coverage" tablosu görünmeli; dergi adını ve indeks satırını işaretle. Sayfa ücretsiz üyelikle giriş ister; girişi başvuru sahibi yapar. Giriş yapılamıyorsa aynı bilgileri gösteren arama sonucu sayfası kullanılabilir.
+
+**WoS'ta olmayan "Diğer" dergi:** Yönetmelik m. 7/4 koşullarının her birini derginin kendi sitesinden göster:
+- en az beş yıldır, yılda en az bir sayı: arşiv sayfası
+- uluslararası editör ya da yayın kurulu: kurul sayfası, ülkeler görünür
+- hakemlik sürecinin açıklaması
+- makale künyelerine siteden erişim: ilgili sayının sayfası
+
+Varsa derginin kendi sitesinde yazan diğer uluslararası dizinleri de ekle; bazı üniversiteler ayrıca dizin ister. Hangi koşulun hangi sayfada olduğunu kısa notla belirt. Gösterilemeyen koşulu "sunulamadı" diye yaz ve atfı riskli say.
+
+Web sayfası çıktılarında açık adres ve erişim tarihi görünmeli.
 
 ## Yayın kanıtı
-- **Makale:** yayıncı PDF'i (cilt, sayı ve sayfa bilgisi işlenmiş son hâli) ve Master Journal List'te derginin indeksini gösteren sayfa. Yönetmelikte ayrı bir Q belgesi isteyen hüküm yoktur ve bazı dosyalarda bu iki belge yeterli olmuştur. Buna karşın birçok üniversite rehberi çeyrekliği gösteren belge ister; İskenderun Teknik'in Ocak 2026 listesinde de "Dergi Q değer belgelenmemiştir" gerekçesiyle düşülen puanlar vardır. Güvenli yol, **Q değerini gösteren WoS/JCR sayfasını da eklemek** ve YÖKSİS'teki Q değeriyle aynı olduğunu kontrol etmektir.
+- **Makale:** yayıncı PDF'i (cilt, sayı ve sayfa bilgisi işlenmiş son hâli) ve derginin Master Journal List profil sayfası. Başvuru sahibinin adını ve künyeyi işaretle. Yönetmelikte ayrı bir Q belgesi isteyen hüküm yoktur; önceki dosyaları bu iki belgeyle kabul edilen başvuru sahibinden Q belgesi istemek zorunlu değildir. Buna karşın birçok üniversite rehberi çeyrekliği gösteren belge ister; İskenderun Teknik'in Ocak 2026 listesinde de "Dergi Q değer belgelenmemiştir" gerekçesiyle düşülen puanlar vardır. Riski başvuru sahibine bildir, kararı ona bırak. Erişim varsa **Q değerini gösteren WoS/JCR sayfasını eklemek** daha güvenlidir. Her durumda hesaptaki Q değerinin YÖKSİS'teki değerle aynı olduğunu kontrol et.
 - **Kitap, bölüm, kitap editörlüğü:** yayınevi sözleşmesi ya da davet mektubu gibi belge (Yönetmelik m. 7/4), kapak, künye ve ISBN, yazarlığı gösteren sayfa, yayınevi belgesi.
 - **Dergi editörlüğü:** görevi, yılı ve sayıyı gösteren belge; indeks belgesi.
 
@@ -102,7 +135,7 @@ Web sayfası çıktılarında açık adres ve tarih görünmeli.
 |---|---|
 | Proje | Destekleyen kurumdan rolü, süreyi ve sonuçlandığını gösteren yazı |
 | Araştırma | Yönetim kurulu izni, başarılı bulunan sonuç raporu ve onayı, süreyi gösteren belge |
-| Tebliğ | Tam metin, program, katılım belgesi, ülke ve katılımcı dağılımı, üniversite yönetim kurulu kararı |
+| Tebliğ | Bildiri kitabının kapağı, ISBN ve içindekiler sayfası, bildirinin tam metni, sözlü sunumu gösteren program sayfası, katılım belgesi, ülke ve katılımcı dağılımı, üniversite yönetim kurulu kararı. Kararda en az beş yabancı ülke ve yarıdan fazla yurt dışı tebliğ koşullarının yazılı olduğunu kontrol et |
 | Patent | İncelemeli tescil belgesi; yabancı dildeyse gerekirse onaylı çeviri |
 | Tasarım | Sözleşme, uygulandığını ya da ticarileştiğini gösteren belge |
 | Sergi | Tarih, yer, bireysel ya da karma niteliği, uluslararası ise kurul onayı |

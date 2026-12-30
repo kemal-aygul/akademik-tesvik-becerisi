@@ -4,7 +4,7 @@
 Tek kaynak yetmez. Kapsamdaki her eser için, yıl süzgeciyle:
 
 1. **Google Scholar** "Alıntılanma sayısı" listesi. En geniş kaynak budur; eser başlığını tırnak içinde aratarak da tara.
-2. **Scopus**: eserin atıf listesi ve `REFTITLE("eser başlığı")` araması.
+2. **Scopus**: eserin atıf listesi ve `REFTITLE("eser başlığı")` araması. Yalnız tarama aracıdır; kanıt olarak sunulmaz (`kanit-belgeleri.md`).
 3. **Web of Science**: erişim varsa atıf listesi.
 4. **OpenAlex, Crossref, Semantic Scholar**: DOI ile çapraz kontrol. Tek başlarına eksik kalırlar.
 5. **TR Dizin ve DergiPark**: Türkçe yayınlar için.
@@ -35,9 +35,10 @@ Her aday için:
 
 - **ESCI, SCI değildir.** Yalnız Emerging Sources Citation Index'te görünen dergi, alan endeksi değilse "Diğer" sütununa girer. Üniversitenin ESCI'yi hangi kategoride saydığını kontrol et; komisyonların sık düzelttiği hatadır.
 - Alan endeksi her alanda yoktur. Örneğin bir komisyon mühendislikte alan endeksi bulunmadığını belirtip bu beyanları TR Dizin ya da "Diğer" saymıştır.
-- WoS'ta olmayan dergiyi hemen eleme. Scopus kaynak sayfası derginin en az beş yıldır tarandığını gösteriyorsa "Diğer" için iyi bir kanıttır.
+- WoS'ta olmayan dergiyi hemen eleme. Yönetmelikteki "diğer uluslararası hakemli dergi" koşullarını (`kurallar.md`) kendi sayfalarında gösteriyorsa "Diğer" sayılabilir. Scopus'ta taranması aday bulmaya yarar, belge yerine geçmez.
 - Derginin adı benzer olabilir; ISSN ile ara. Atfın yapıldığı yıldaki durumu esas al.
 - Şüpheli ya da indeksten çıkarılmış dergiyi işaretle ve başvuru sahibine sor.
+- Kitap ve kitap bölümünde dergi indeksi aranmaz; yayınevinin uluslararası niteliği belgelenir. WoS'ta ya da Scopus'ta görünmemesi elemek için neden değildir.
 - Bir dergi iki sütuna giriyorsa yalnız birine yaz.
 
 ## 5. Tam metni al
@@ -45,7 +46,7 @@ Her aday için:
 - Önce açık erişim sürümü, sonra başvuru sahibinin kurum erişimi (kampüs ağı ya da kütüphane vekil sunucusu). Tarayıcı kontrolün varsa başvuru sahibinin kendi oturumunda, yayıncının ya da PDF görüntüleyicinin kendi indirme düğmesini kullan.
 - Yalnız gereken makaleleri, tek tek indir. Toplu indirme kurumun erişimini kapattırabilir.
 - Robot doğrulaması ya da giriş ekranını başvuru sahibi geçer.
-- Erişim yoksa: kütüphaneler arası ödünç ya da yazara istek. İstek metnini hazırla, gönderimi başvuru sahibine bırak.
+- Erişim yoksa: kütüphaneler arası ödünç ya da yazara istek. İstek metnini hazırla, gönderimi başvuru sahibine bırak. Bölümün tamamı gerekmez: ilk sayfa, atıf sayfası, kaynakça sayfası ve künye yeter. Bunlar da gelmezse `kanit-belgeleri.md` içindeki "İstenen belge bulunamıyorsa" bölümünü uygula.
 - İndirilen dosyanın doğru makale olduğunu ilk sayfadan kontrol et.
 - Korsan sitelerden indirme.
 

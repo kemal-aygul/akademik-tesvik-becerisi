@@ -12,7 +12,7 @@ Amaç: Komisyonun her beyanı tek bakışta doğrulayabileceği, mükerrer ya da
 ## Değişmez kurallar
 
 1. **Uydurma yok.** Yayın, atıf, cilt, sayfa, indeks, Q değeri veya DOI tahmin edilmez. Doğrulanamayan bilgi "doğrulanamadı" diye yazılır.
-2. **Görmediğin atfı "hazır" sayma.** Eserin hem metin içinde hem kaynakçada geçtiğini tam metinden gör. Yalnız Crossref, Scopus veya Scholar kaydı varsa durumu "tam metin eksik"tir.
+2. **Görmediğin atfı "hazır" sayma.** Eserin hem metin içinde hem kaynakçada geçtiğini tam metinden gör. Göremiyorsan durumu "tam metin eksik"tir; eldeki en sağlam belgelerle açıklama notlu kanıt hazırlansa bile puanını ayrı göster.
 3. **Cilt ve sayfa (ya da makale) numarası almamış yayın beyan edilmez.** Erken erişim, "in press" ve "online first" yayınlar "Bekleyenler" sayfasına gider.
 4. **Bir atıf bir kez beyan edilir.** Önceki yılların tablolarıyla karşılaştırmadan tablo tamamlanmış sayılmaz.
 5. **Resmî işlemler kişiye aittir.** YÖKSİS'e giriş, beyan, imza ve gönderim başvuru sahibinindir. Parola isteme, robot doğrulamasını (CAPTCHA) geçmeye çalışma.
@@ -47,6 +47,7 @@ Yanlış beyanın sonucu ağırdır: Kapsama girmediği sonradan anlaşılan faa
 - O yıl biten proje, araştırma, patent, tasarım, sergi, tebliğ, ödül, editörlük
 - Devlet üniversitesi kadrosuna geçiş tarihi ve öncesinde üretilen eserler
 - Üniversitenin bu yılki takvimi, rehberi ve istediği dosya biçimi; atıf kanıtı olarak WoS listesini mi, tam sayfa setini mi istediği
+- Önceki yıllarda sunulan kanıtlardan puanı düşülen oldu mu, hangi gerekçeyle
 - Tam metinleri indirebilmek için ChatGPT ya da Claude'un Chrome eklentisi kurulu ve bağlı mı, kurum erişimi (kampüs ağı) var mı
 
 ### 2. Güncel kuralları doğrula
@@ -62,7 +63,9 @@ Her yayın için künye, yazar sayısı, k, indeks ve Q değerini bul; belgesini
 Kapsamdaki **her eser için ayrı** tarama yap. Sonuçları üçe ayır: tabloya girenler, bekleyenler, elenenler (gerekçesiyle).
 
 ### 6. Kanıtları hazırla
-Varsayılan yol, tabloya giren her atıf için işaretli kanıt PDF'i, indeks belgesi ve tam metindir. WoS atıf listesiyle yetinmek ancak üniversitenin rehberi bunu açıkça kabul ediyorsa mümkündür (`kanit-belgeleri.md`, "Atıf hangi yolla kanıtlanabilir").
+Önceki yılların dosyası puan düşülmeden kabul edildiyse kanıtlarının içini (sayfa sırası, işaretler, indeks sayfasının türü) incele ve aynı biçimi kullan; bu yılki rehber başka bir şey istiyorsa rehbere uy. Örnek yoksa varsayılan yol, tabloya giren her atıf için işaretli kanıt PDF'i, indeks belgesi ve tam metindir. WoS atıf listesiyle yetinmek ancak üniversitenin rehberi bunu açıkça kabul ediyorsa mümkündür (`kanit-belgeleri.md`, "Atıf hangi yolla kanıtlanabilir").
+
+İstenen bir belge bulunamıyorsa eldeki en sağlam kanıtı sun ve PDF'in başına nedenini anlatan kısa bir açıklama notu koy (`kanit-belgeleri.md`, "İstenen belge bulunamıyorsa"). Scopus'u taramada kullan, kanıt olarak sunma.
 
 ### 7. Tabloları doldur, puanı hesapla
 Ham puanı, 30 üst sınırı uygulanmış net puanı ve toplamı ayrı göster. Toplam 30'un altındaysa ödeme yapılmaz; bunu açıkça söyle.
@@ -70,7 +73,7 @@ Ham puanı, 30 üst sınırı uygulanmış net puanı ve toplamı ayrı göster.
 Atıf puanı 30'a ulaştığında, reddedilebilecek atıflara karşı birkaç yedek atfın belgelerini `Atıf/Yedek` klasöründe hazır tut.
 
 ### 8. Denetle ve raporla
-`denetim.md` listesini uygula. Raporda şunları ver: puan özeti, eksik belgeler, başvuru sahibinin karar vereceği konular, kendisinin yapacağı işler ve son tarih. Belgesi eksik atıflara dayanan puanı ayrı belirt.
+`denetim.md` listesini uygula. Raporda şunları ver: puan özeti, eksik belgeler, başvuru sahibinin karar vereceği konular, kendisinin yapacağı işler ve son tarih. Belgesi eksik ya da açıklama notlu kanıta dayanan puanı ayrı belirt ve bunlar reddedilirse toplamın kaç olacağını yaz.
 
 ## Gizlilik ve telif
 - YÖKSİS çıktısı telefon, adres ve imza içerir; dış servislere yükleme.

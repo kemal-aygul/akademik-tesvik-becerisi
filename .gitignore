@@ -1,0 +1,9 @@
+# Kişisel başvuru dosyaları depoya girmesin
+*.pdf
+*.xlsx
+!akademik-tesvik/assets/*.xlsx
+!akademik-tesvik/ornek/*.xlsx
+!akademik-tesvik/references/yonetmelik-birlestirilmis-metin.pdf
+~$*
+desktop.ini
+*.zip

@@ -1,0 +1,49 @@
+﻿Faaliyet türü,Tür üst puanı,Faaliyet,Çarpan,Oran A1 (%),Oran A2 (%),Oran A3 (%),Oran A4 (%),Çarpansız puan A1,Çarpansız puan A2,Çarpansız puan A3,Çarpansız puan A4
+Proje,20,"TÜBİTAK 1001, 1003, 1004, 1007, 1505, 2244, 3501, SAYEM, COST, uluslararası ikili iş birliği",r,80,80,80,80,16,16,16,16
+Proje,20,"TÜBİTAK 1005, 3001",r,70,70,70,70,14,14,14,14
+Proje,20,H2020,r,100,100,100,100,20,20,20,20
+Proje,20,Diğer uluslararası Ar-Ge projesi (en az 9 ay),r,40,40,40,40,8,8,8,8
+Proje,20,Diğer ulusal Ar-Ge projesi (en az 9 ay),r,20,20,20,20,4,4,4,4
+Araştırma,15,Yurt dışı araştırma (ay başına),ay,15,15,15,15,2.25,2.25,2.25,2.25
+Araştırma,15,Yurt içi araştırma (ay başına),ay,10,10,10,10,1.5,1.5,1.5,1.5
+Yayın,30,SCI/SCI-Expanded/SSCI/AHCI: araştırma makalesi,k x p,60,80,60,80,18,24,18,24
+Yayın,30,"SCI/SCI-Expanded/SSCI/AHCI: derleme, editöre mektup, vaka takdimi, teknik not vb.",k x p,30,40,30,40,9,12,9,12
+Yayın,30,Alan endeksi: araştırma makalesi,k,20,25,20,25,6,7.5,6,7.5
+Yayın,30,Diğer uluslararası hakemli dergi: araştırma makalesi,k,15,20,15,20,4.5,6,4.5,6
+Yayın,30,ULAKBİM TR Dizin: araştırma makalesi,k,15,20,15,20,4.5,6,4.5,6
+Yayın,30,Editörlük: SCI/SCI-Expanded/SSCI/AHCI,,25,25,25,25,7.5,7.5,7.5,7.5
+Yayın,30,Editörlük: alan endeksi,,15,15,15,15,4.5,4.5,4.5,4.5
+Yayın,30,Editörlük: diğer uluslararası hakemli dergi,,10,10,10,10,3,3,3,3
+Yayın,30,Editörlük: ULAKBİM TR Dizin,,10,10,10,10,3,3,3,3
+Yayın,30,Tanınmış uluslararası yayınevi: kitap,k,100,100,100,100,30,30,30,30
+Yayın,30,Tanınmış uluslararası yayınevi: kitap editörlüğü,k,60,60,60,60,18,18,18,18
+Yayın,30,Tanınmış uluslararası yayınevi: kitap bölümü,k,25,25,25,25,7.5,7.5,7.5,7.5
+Yayın,30,Ulusal yayınevi: kitap (tanım iptal; komisyona sor),k,50,50,50,50,15,15,15,15
+Yayın,30,Ulusal yayınevi: kitap bölümü (tanım iptal; komisyona sor),k,15,15,15,15,4.5,4.5,4.5,4.5
+Yayın,30,Ses/görüntü kaydı: uluslararası kişisel,,,,,20,,,,6
+Yayın,30,Ses/görüntü kaydı: uluslararası karma,,,,,10,,,,3
+Yayın,30,Ses/görüntü kaydı: ulusal kişisel,,,,,10,,,,3
+Tasarım,15,"Endüstriyel, çevresel, grafiksel, sahne, moda veya çalgı tasarımı",1/kişi,15,15,15,15,2.25,2.25,2.25,2.25
+Sergi,15,Yurt dışı bireysel etkinlik,,,,,30,,,,4.5
+Sergi,15,Yurt içi bireysel etkinlik,,,,,15,,,,2.25
+Sergi,15,Yurt dışı grup/karma/toplu etkinlik,,,,,15,,,,2.25
+Sergi,15,Yurt içi grup/karma/toplu etkinlik,,,,,8,,,,1.2
+Patent,30,Uluslararası patent,k,100,100,100,100,30,30,30,30
+Patent,30,Ulusal patent (incelemeli),k,60,60,60,60,18,18,18,18
+Atıf,30,SCI/SCI-Expanded/SSCI/AHCI dergisindeki makalede atıf,,4,6,4,6,1.2,1.8,1.2,1.8
+Atıf,30,Alan endeksindeki dergide atıf,,1.5,3,1.5,3,0.45,0.9,0.45,0.9
+Atıf,30,Diğer uluslararası hakemli dergide atıf,,1,2,1,2,0.3,0.6,0.3,0.6
+Atıf,30,ULAKBİM TR Dizin dergisinde atıf,,1,2,1,2,0.3,0.6,0.3,0.6
+Atıf,30,Tanınmış uluslararası yayınevinin kitabında atıf,,4,8,4,8,1.2,2.4,1.2,2.4
+Atıf,30,Ulusal yayınevinin kitabında atıf (tanım iptal; komisyona sor),,2,4,2,4,0.6,1.2,0.6,1.2
+Atıf,30,Güzel sanat eserinin uluslararası kaynakta yer alması,,,,,8,,,,2.4
+Atıf,30,Güzel sanat eserinin ulusal kaynakta yer alması,,,,,4,,,,1.2
+Tebliğ,20,"Hakemli uluslararası etkinlikte sözlü sunulmuş, yayımlanmış tam bildiri",k,15,15,15,15,3,3,3,3
+Ödül,20,YÖK Yılın Doktora Tezi Ödülü,,100,100,100,100,20,20,20,20
+Ödül,20,TÜBİTAK Bilim Ödülü,,100,100,100,100,20,20,20,20
+Ödül,20,TÜBA Akademi Ödülü,,100,100,100,100,20,20,20,20
+Ödül,20,Yurt dışı bilim ödülü,,40,40,40,40,8,8,8,8
+Ödül,20,Yurt içi bilim ödülü,,20,20,20,20,4,4,4,4
+Ödül,20,Güzel sanatlar uluslararası derece ödülü,,,,,40,,,,8
+Ödül,20,Güzel sanatlar ulusal derece ödülü,,,,,20,,,,4
+Ödül,20,"Mimarlık, planlama, tasarım yarışması derece ödülü",,,,20,,,,4,

@@ -1,0 +1,18 @@
+﻿Katsayı,Durum,Değer
+k,1 kişi,1
+k,2 kişi,0.8
+k,3 kişi,0.6
+k,4 kişi,0.45
+k,5 ve üzeri,1/kişi sayısı
+p,Q1,1
+p,Q2,0.8
+p,Q3,0.5
+p,Q4,0.25
+p,Q değeri belirlenmemiş,0.25
+p,AHCI,0.5
+r,Yürütücü,1
+r,"Araştırmacı, bursiyer",0.5
+Ödeme oranı,Profesör,1
+Ödeme oranı,Doçent,0.9
+Ödeme oranı,Doktor öğretim üyesi,0.8
+Ödeme oranı,"Araştırma görevlisi, öğretim görevlisi",0.7
